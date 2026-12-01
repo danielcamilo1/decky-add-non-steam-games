@@ -1,6 +1,10 @@
 {
   "name": "add-non-steam-games",
   "version": "1.7.13",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/danielcamilo1/decky-add-non-steam-games.git"
+  },
   "description": "Decky Loader plugin to add non-Steam games to your Steam library from Game Mode",
   "type": "module",
   "scripts": {
